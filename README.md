@@ -31,14 +31,13 @@ Estos datasets se complementan para analizar el comportamiento del usuario, su c
 
 ## 🎯 Tareas del proyecto
 
-|------|---------|----------------------------|
-| 1️⃣ | Cargar y explorar los datasets (`plans`, `users_latam`, `usage`) | Visión clara de la estructura y tipos de columna. 
-| 2️⃣ | Identificar problemas de calidad, se realizaron analisis con describe() e info() | Lista priorizada de problemas que pueden sesgar decisiones. 
-| 3️⃣ | Limpieza básica sustitucion de valores Sentinela por pd.NA, Omision de valores faltantes en columnas no criticas para el analisis| Datos consistentes, se realizaron converciones de tipo de datos numericos y fecha en datetime.
-| 4️⃣ | Estadísticas descriptivas | Medidas clave (media, mediana, percentiles) del comportamiento típico y extremo. Se realizaron nuevas columnas y tablas las cuales se unieron por medio de merge a los datasets originales, esto con la finalildad de mejorar el analisis  
-| 5️⃣ | Visualización y detección de outliers | Histogramas, boxplots  y countplots para detectar sesgos y patrones. 
-| 6️⃣ | Segmentación | Se agruparon clientes por edad y nivel de uso. 
-| 7️⃣ | Insight ejecutivo | Conclusiones y recomendaciosnes comerciales. 
+ 1️⃣  Cargar y explorar los datasets (`plans`, `users_latam`, `usage`) | Visión clara de la estructura y tipos de columna. 
+ 2️⃣  Identificar problemas de calidad, se realizaron analisis con describe() e info() | Lista priorizada de problemas que pueden sesgar decisiones. 
+ 3️⃣  Limpieza básica sustitucion de valores Sentinela por pd.NA, Omision de valores faltantes en columnas no criticas para el analisis| Datos consistentes, se realizaron converciones de tipo de datos numericos y fecha en datetime.
+ 4️⃣  Estadísticas descriptivas | Medidas clave (media, mediana, percentiles) del comportamiento típico y extremo. Se realizaron nuevas columnas y tablas las cuales se unieron por medio de merge a los datasets originales, esto con la finalildad de mejorar el analisis  
+ 5️⃣  Visualización y detección de outliers | Histogramas, boxplots  y countplots para detectar sesgos y patrones. 
+ 6️⃣  Segmentación | Se agruparon clientes por edad y nivel de uso. 
+ 7️⃣  Insight ejecutivo | Conclusiones y recomendaciosnes comerciales. 
 
 
 - Integrar y limpiar bases de datos provenientes de tres fuentes distintas.  
